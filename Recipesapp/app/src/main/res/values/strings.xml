@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Recipesapp</string>
+
+    <!-- Login Screen -->
+    <string name="login_title">Welcome Back!</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_link">Don\'t have an account? Register</string>
+
+    <!-- Menu -->
+    <string name="menu_profile">Profile</string>
+    <string name="menu_logout">Logout</string>
+
+    <!-- Messages -->
+    <string name="logout_confirmation">Are you sure you want to logout?</string>
+    <string name="logout_success">Logged out successfully</string>
+    <string name="welcome_message">Welcome, %s!</string>
+</resources>
